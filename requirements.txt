@@ -1,0 +1,15 @@
+streamlit
+flask
+openai
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+shap
+lime
+transformers
+torch
+sentence-transformers
+joblib
